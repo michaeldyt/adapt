@@ -1,0 +1,16 @@
+[
+  {"name": "nominal", "split": "nominal", "friction_scale": 1.0, "slope_degrees": 0.0},
+  {"name": "id-friction-low", "split": "id", "friction_scale": 0.7, "slope_degrees": 0.0},
+  {"name": "id-friction-high", "split": "id", "friction_scale": 1.3, "slope_degrees": 0.0},
+  {"name": "id-downhill", "split": "id", "friction_scale": 1.0, "slope_degrees": -6.0},
+  {"name": "id-uphill", "split": "id", "friction_scale": 1.0, "slope_degrees": 6.0},
+  {"name": "id-low-downhill", "split": "id", "friction_scale": 0.7, "slope_degrees": -6.0},
+  {"name": "id-low-uphill", "split": "id", "friction_scale": 0.7, "slope_degrees": 6.0},
+  {"name": "id-high-downhill", "split": "id", "friction_scale": 1.3, "slope_degrees": -6.0},
+  {"name": "id-high-uphill", "split": "id", "friction_scale": 1.3, "slope_degrees": 6.0},
+  {"name": "ood-friction", "split": "ood", "friction_scale": 0.4, "slope_degrees": 0.0},
+  {"name": "ood-downhill", "split": "ood", "friction_scale": 1.0, "slope_degrees": -12.0},
+  {"name": "ood-uphill", "split": "ood", "friction_scale": 1.0, "slope_degrees": 12.0},
+  {"name": "ood-low-downhill", "split": "ood", "friction_scale": 0.4, "slope_degrees": -12.0},
+  {"name": "ood-low-uphill", "split": "ood", "friction_scale": 0.4, "slope_degrees": 12.0}
+]

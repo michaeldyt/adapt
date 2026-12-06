@@ -1,0 +1,15 @@
+name,split,friction_scale,slope_degrees,episodes,success,fall,timeout,success_rate
+nominal,nominal,1.0,0.0,50,49,1,0,0.98
+id-friction-low,id,0.7,0.0,50,48,2,0,0.96
+id-friction-high,id,1.3,0.0,50,50,0,0,1.0
+id-downhill,id,1.0,-6.0,50,50,0,0,1.0
+id-uphill,id,1.0,6.0,50,46,4,0,0.92
+id-low-downhill,id,0.7,-6.0,50,49,1,0,0.98
+id-low-uphill,id,0.7,6.0,50,48,2,0,0.96
+id-high-downhill,id,1.3,-6.0,50,49,1,0,0.98
+id-high-uphill,id,1.3,6.0,50,45,5,0,0.9
+ood-friction,ood,0.4,0.0,50,49,1,0,0.98
+ood-downhill,ood,1.0,-12.0,50,47,3,0,0.94
+ood-uphill,ood,1.0,12.0,50,18,32,0,0.36
+ood-low-downhill,ood,0.4,-12.0,50,42,8,0,0.84
+ood-low-uphill,ood,0.4,12.0,50,11,39,0,0.22

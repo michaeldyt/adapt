@@ -1,0 +1,79 @@
+{
+  "method": "world-latent-posvel64-raw",
+  "source_recipe": "Uniform DR",
+  "external_archive": {
+    "filename": "walker-runtime.tar.gz",
+    "sha256": "f7f243de7a46111c5163ba134e26fb8c2b7ad298f83fa0257b5f76aa965e7204"
+  },
+  "sources": {
+    "0": {
+      "path": "results/stage3-global-posvel-width-v1/source/runs/width64-s0/train/attempt-0001/training/width64-s0/Walker/checkpoint.pt",
+      "sha256": "591e8cce43739e0f800d31fa2bcab47346f2d344dd80339272f5bd0a972aba53",
+      "global_step": 1000053
+    },
+    "1": {
+      "path": "results/stage3-global-posvel-width-v1/source/runs/width64-s1/train/attempt-0001/training/width64-s1/Walker/checkpoint.pt",
+      "sha256": "abea948a36fcf78a0ffdfbc14b7ab721000c4767614135cf4bc3841b8f3aa0f2",
+      "global_step": 1000001
+    },
+    "2": {
+      "path": "results/stage3-global-posvel-width-v1/source/runs/width64-s2/train/attempt-0001/training/width64-s2/Walker/checkpoint.pt",
+      "sha256": "a6e57ecab594c946a781db67f8cd300b22f2a4ced0da8a8d77f68630ee67a102",
+      "global_step": 1000058
+    }
+  },
+  "encoder": {
+    "path": "results/stage3-global-posvel-width-v1/fit-64/velocity.pt",
+    "sha256": "944e19631067356ddc36b10bad5bb0772d21ec428c14ff62d1e82e772c1bd7f5"
+  },
+  "protocol": {
+    "path": "results/stage3-global-posvel-width-v1/transfer/adapt_protocol.json",
+    "sha256": "5e1433aaa5cc519e268756dbc78dcb818be081e67e9960ffdbacd29ed29b4456"
+  },
+  "decoder": {
+    "path": "results/stage3-source-decoder-v1/decoder.pt",
+    "sha256": "fce856d8c75e7830b802d60a90bba429bbc637f90ab7125d24bcd194aa26c1a3"
+  },
+  "players": {
+    "train": {
+      "path": "builds/walker-body-joint-labels-v2/Walker.x86_64",
+      "runtime_sha256": "35474bdf6aa2414966d18aeb85aa79b3175767afcbb7ac012bfae7ca4cde5975"
+    },
+    "eval": {
+      "path": "builds/walker-body-context-v2/Walker.x86_64",
+      "runtime_sha256": "2f34184e56370026faf0bc4e7b56ef507f1b64ea49479b914b8b988a6a559f1f"
+    }
+  },
+  "actors": [
+    {
+      "seed": 0, "target": "damping-high", "budget": 262144, "transitions": 262150,
+      "path": "results/stage3-global-posvel-width-v1/transfer/adapt/world-latent-posvel64-raw-s0-damping-high/attempt-0001/actor-262144.pt",
+      "sha256": "34e960ae1c8ee0fd4ba3c06fda1e2bfdcab490bed1c6d144a752c4e38f7e2192"
+    },
+    {
+      "seed": 0, "target": "slope-high", "budget": 262144, "transitions": 262150,
+      "path": "results/stage3-global-posvel-width-v1/transfer/adapt/world-latent-posvel64-raw-s0-slope-high/attempt-0001/actor-262144.pt",
+      "sha256": "ad1f1b1a543c97c4e2f6dd7b00869ab7b34162207a6721396446f794178fb438"
+    },
+    {
+      "seed": 1, "target": "damping-high", "budget": 262144, "transitions": 262150,
+      "path": "results/stage3-global-posvel-width-v1/transfer/adapt/world-latent-posvel64-raw-s1-damping-high/attempt-0001/actor-262144.pt",
+      "sha256": "971f4ea4aaa87fd6b5ee48c31fd759cfe29ca091a4b8422eb4a96308cf55e973"
+    },
+    {
+      "seed": 1, "target": "slope-high", "budget": 262144, "transitions": 262150,
+      "path": "results/stage3-global-posvel-width-v1/transfer/adapt/world-latent-posvel64-raw-s1-slope-high/attempt-0001/actor-262144.pt",
+      "sha256": "9f5f9fef785ed1ead13a4ec8292a1d93525d44ef838bad70b64525b04720354a"
+    },
+    {
+      "seed": 2, "target": "damping-high", "budget": 262144, "transitions": 262150,
+      "path": "results/stage3-global-posvel-width-v1/transfer/adapt/world-latent-posvel64-raw-s2-damping-high/attempt-0001/actor-262144.pt",
+      "sha256": "50f8a7489987f6f2fb4295ea0ee00fc228fc09331450303f0960d91c5962583e"
+    },
+    {
+      "seed": 2, "target": "slope-high", "budget": 262144, "transitions": 262150,
+      "path": "results/stage3-global-posvel-width-v1/transfer/adapt/world-latent-posvel64-raw-s2-slope-high/attempt-0001/actor-262144.pt",
+      "sha256": "ff6c39d93ffcada5606a27e697a26a2d93e5d38fb26d8a20b83f4737497ba26b"
+    }
+  ]
+}

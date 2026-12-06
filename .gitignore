@@ -1,0 +1,10 @@
+# Large, separately verified runtime assets and generated experiment output.
+/artifacts/
+walker-runtime.tar.gz
+/results/
+/builds/
+/.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/

@@ -1,0 +1,32 @@
+{
+  "methods": ["film", "learned"],
+  "training_seeds": [0, 1, 2],
+  "budgets": [200000, 400000, 600000, 800000, 1000000, 1200000, 1400000, 1600000, 1800000, 2000000],
+  "training_steps": 2000000,
+  "training": "Fresh FiLM only; reuse integrated-v1 learned runs. Same PPO and uniform DR, 2M linear learning-rate schedule from 0.0003; architecture-matched common-foundation initialization.",
+  "checkpoint_max_deviation": 1000,
+  "final_checkpoint": "checkpoint.pt",
+  "runtime_fingerprint_scheme": "unity_runtime_manifest_v2",
+  "episode_protocol": "deferred_contacts_v1",
+  "episode_selection": "all_complete",
+  "validation_cells": "repro/context/validation_cells.json",
+  "full_cells": "repro/context/cells.json",
+  "episodes_per_cell": 50,
+  "action_mode": "stochastic",
+  "device": "cpu",
+  "eval_seed": "1000 + train_seed",
+  "plateau": {
+    "success_min": 0.95,
+    "absolute_change_max": 0.02,
+    "stable_edges_min": 2,
+    "require_terminal_suffix": true,
+    "statistics": ["nominal", "id"],
+    "aggregation": "Nominal cell success and equal-weight ID-cell macro success; method curves equal-weight the three seed curves.",
+    "rule": "Both statistics must be >=0.95 at every checkpoint in the suffix and change by <=0.02 on every adjacent edge through 2M. Earliest qualifying suffix onset and its third-checkpoint confirmation are reported separately."
+  },
+  "selection": "Common budget is the maximum of the two method-mean earliest confirmation budgets, or null if either method has no qualifying suffix. Full-grid evaluation uses this budget only if earlier than 2M, plus final 2M in every case. Never select onset. Snapshot all selected checkpoints before validation and chosen full-grid checkpoints before OOD.",
+  "ood_used_for_selection": false,
+  "ood_used_for_stopping": false,
+  "interpretation": "Operational frozen-success plateau only; no statistical significance or formal convergence claim.",
+  "analyzer_cli": "python repro/context/checkpoint_convergence.py --validation OUTPUT/validation --protocol repro/context/film_convergence_protocol.json --output NEW_DIRECTORY"
+}

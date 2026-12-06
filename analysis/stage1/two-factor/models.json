@@ -1,0 +1,62 @@
+{
+  "uniform/701": {
+    "source": "train-WalkerFrictionStandard-701-20261121-002335-311950",
+    "step": 300028,
+    "sha256": "9331b839bf67ad755c5ebba47c8ee65e78430654cd78865a24edbd057e1de5f1"
+  },
+  "plr/701": {
+    "source": "train-WalkerFrictionStandard-701-20261121-003337-425466",
+    "step": 300053,
+    "sha256": "b3f02573ffca69ea9bc2f229477df7689ac16d30ea945b7bb709f8d4eb7473dc"
+  },
+  "plr-sharp/701": {
+    "source": "train-WalkerFrictionStandard-701-20261121-004436-452404",
+    "step": 300072,
+    "sha256": "c4dd1acd34acd991284b205a137f9be8f8cc8fdc638342d46b5a7e159b1d4b0b"
+  },
+  "weak-region/701": {
+    "source": "train-WalkerFrictionStandard-701-20261121-005537-454866",
+    "step": 300031,
+    "sha256": "a06c2d9c0466e72de035c830acd525009790e1cac862ce2a0f93572e14c53cbd"
+  },
+  "uniform/702": {
+    "source": "train-WalkerFrictionStandard-702-20261121-010509-610494",
+    "step": 300064,
+    "sha256": "13b34717d377468cb3dc28d6b19c017966947898302284c4e0bd3dc28b686bd6"
+  },
+  "plr/702": {
+    "source": "train-WalkerFrictionStandard-702-20261121-011538-712058",
+    "step": 300003,
+    "sha256": "a98b05fa2894ce4710084f6935b9c7145d20c166abec8d862e9d8abe908cf2cc"
+  },
+  "plr-sharp/702": {
+    "source": "train-WalkerFrictionStandard-702-20261121-012811-719752",
+    "step": 300030,
+    "sha256": "337384f93c7b030ecf4129eb346567605af348434a15832784b18b5b596e3c68"
+  },
+  "weak-region/702": {
+    "source": "train-WalkerFrictionStandard-702-20261121-014031-775258",
+    "step": 300043,
+    "sha256": "635a0aabdeb840e494b2d4ee53cab7f27dd1afe67544439ab83df466da5950e5"
+  },
+  "uniform/703": {
+    "source": "train-WalkerFrictionStandard-703-20261121-015119-002340",
+    "step": 300034,
+    "sha256": "44a428a328d6cdf1d0ca5158ac54f096b33ea0f67f801f0066ce3103287928ea"
+  },
+  "plr/703": {
+    "source": "train-WalkerFrictionStandard-703-20261121-020137-650975",
+    "step": 300028,
+    "sha256": "c4667bfcdcff5e96a693215554eb1cbb6dd57aab90e2b142a092abeecaa9c6dc"
+  },
+  "plr-sharp/703": {
+    "source": "train-WalkerFrictionStandard-703-20261121-021337-954381",
+    "step": 300040,
+    "sha256": "56ef82a6bc35af7348b5cdcabecaadefd93eba309b5b8f71d02387cce42f5ad9"
+  },
+  "weak-region/703": {
+    "source": "train-WalkerFrictionStandard-703-20261121-022511-310158",
+    "step": 300036,
+    "sha256": "cc245f5ea7c49ea1731ec8ffdc9255afa9e6aba4d98e90fb057471aef28d4ff2"
+  }
+}

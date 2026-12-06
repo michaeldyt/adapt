@@ -1,0 +1,14 @@
+{
+  "version": "stage2-body-ood-v2",
+  "foundation_sha256": "36aa504303d9000607d0ed3d6d3fd93af10a10731d2165da25bec85698028128",
+  "methods": ["none", "terrain-only", "raw", "interaction", "learned", "film", "world-joints-raw"],
+  "seeds": [0, 1, 2], "steps": 1000000, "sampler": "uniform", "time_scale": 20,
+  "train_pool": "factorial_pool.tsv", "body_train": {"damper": [1, 1.8], "limb": [0.75, 1.25]},
+  "terrain_anchors": [[-3, 0.85], [-3, 1.15], [3, 0.85], [3, 1.15]],
+  "damper_test": {"id": 1.4, "low": 0.75, "high": 2.1},
+  "mass_test": {"id": [1, 1, 1, 1], "asym": [0.6, 1.4, 1.4, 0.6], "mirror": [1.4, 0.6, 0.6, 1.4]},
+  "mass_order": ["left_arm", "right_arm", "left_leg", "right_leg"],
+  "episodes_per_agent": 5, "agents": 10, "eval_seed_offset": 1000,
+  "evaluation": "Final checkpoint only, stochastic action, no normalization update; same per-cell RNG reset for all methods and body settings of a seed. First 5 complete per instance, not the globally fastest 50. Four exact in-pool terrain anchors, no terrain extrapolation. Body factors held fixed within each cell. No OOD-based tuning/stopping.",
+  "analysis": "Within each seed average anchors and directions equally, then average three paired training seeds. Primary: equal-weight body-shift families (damping-only, mass-only, combined). Reference ID = same terrain with midpoint damping and nominal masses. Secondary: per-family ID minus OOD drop, paired method minus terrain-only and world minus raw. Archive cell counts/falls/timeouts."
+}

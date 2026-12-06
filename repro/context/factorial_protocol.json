@@ -1,0 +1,19 @@
+{
+  "version": "factorial-terrain-300k-v1",
+  "samplers": ["uniform", "plr", "plr-sharp", "weak-region"],
+  "methods": ["none", "raw", "interaction", "learned", "film"],
+  "train_seeds": [0, 1, 2],
+  "training": {
+    "steps": 300000, "checkpoint": "only the final Walker/checkpoint.pt produced by a successful fresh training process; actual global_step may exceed the threshold by the last ML-Agents trajectory/batch. Lock its SHA before any evaluation of this run.",
+    "schedule": "own 300k linear decay, not a checkpoint from a longer schedule", "template": "config/ppo/WalkerContext.yaml", "template_sha256": "7db7c360a172dbc3a7b6e51fe04341870701abdb9d570da200628564ba89057a",
+    "foundation": "results/flat-foundation-v1/Walker/checkpoint.pt", "foundation_sha256": "36aa504303d9000607d0ed3d6d3fd93af10a10731d2165da25bec85698028128",
+    "migrations": {"context-init": "7debed4db5bdbd8df18ebf5980da2c2522f2f4e9bf93222d2eb44d32d457cd59", "context-learned-init": "374b59ce33b637ced83a8d2553b2f1220c7424b48afe644d393e0297f0cbbfa0", "context-film-init": "4b7345a86b32f3688516c2467df783e46e8655de4e9cfc8dacbaee7a247942ea"},
+    "normalizers": "actor and critic: exact foundation count and 243 state entries; six context entries start with mean zero and unit variance; training normalization enabled, fresh Adam",
+    "time_scale": 20, "train_deadline_seconds": 10800, "eval_deadline_seconds": 7200,
+    "assignment": "15 blocks of four. Rotate sampler slot each block; method depends on block and sampler. Rotate training seed on each pass over the five methods. Lane = interleaved job ordinal modulo lane count; lane i exposes GPU i and CPUs 8i..8i+7."
+  },
+  "pool": {"file": "factorial_pool.tsv", "columns": ["level_id", "slope_degrees", "friction_scale"], "no_header": true, "slope_degrees": [-8, 8], "friction_scale": [0.6, 1.4], "design": "Fixed finite pool intentionally replaces continuous stage-2 DR. 8x8 equal-width cell centers; slope-major, friction-minor; no original eval point reused. Same pool for every training run; no mass/damping changes.", "quadrants": "2*(slope>=0)+(friction_scale>=1); exactly 16 levels per quadrant"},
+  "sampling": {"uniform": "uniform with replacement, including first draw", "adaptive_warmup": "first 64 draws enumerate level IDs in order", "plr": "latest per-level completed non-interrupted episode mean absolute PPO GAE; rank^-1 mixture 90% with 10% staleness; warm-start with uniform draws if scores have not arrived", "plr-sharp": "same as PLR, rank^-10", "weak-region": "50% uniform pool, otherwise uniform within a weakest quadrant; Bernoulli success in last 32 completed outcomes per quadrant, Laplace smoothing (wins+1)/(n+2), random ties"},
+  "evaluation": {"cells": "repro/context/cells.json", "grid_sha256": "e283568878af665c6d1149b871537c7393676b972cc4c943e6c95e851bfd4c63", "episodes_per_cell": 50, "action_mode": "stochastic", "device": "cpu", "context_intervention": "correct", "eval_seed": "1000 + train_seed", "episode_selection": "all_complete", "episode_protocol": "deferred_contacts_v1", "time_scale": 20, "frozen": true, "ood_for_stopping_or_selection": false},
+  "analysis": {"primary": "equal-weight macro success across original five OOD cells; fractions, not percent", "secondary": "macro of eight ID cells and separate nominal success", "replication": "three independent training seeds; equal-weight mean and sample SD (ddof=1)", "paired_effects": ["Y[s,m]-Y[uniform,m]", "Y[s,m]-Y[s,none]", "(Y[s,m]-Y[uniform,m])-(Y[s,none]-Y[uniform,none])"], "interpretation": "Within this finite terrain pool and 300k schedule only. Paired differences use training seeds, not individual episodes as independent training replicates."}
+}

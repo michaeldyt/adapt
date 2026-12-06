@@ -1,0 +1,13 @@
+target,arm,seed,hit70,confirmed70
+damping-high,none,0,81920,98310
+damping-high,none,1,81920,98310
+damping-high,none,2,81920,98310
+damping-high,world-latent-posvel64-raw,0,32770,49160
+damping-high,world-latent-posvel64-raw,1,49160,65540
+damping-high,world-latent-posvel64-raw,2,32770,49160
+slope-high,none,0,81920,98310
+slope-high,none,1,81920,98310
+slope-high,none,2,98310,114690
+slope-high,world-latent-posvel64-raw,0,65540,81920
+slope-high,world-latent-posvel64-raw,1,81920,98310
+slope-high,world-latent-posvel64-raw,2,81920,98310

@@ -1,0 +1,311 @@
+{
+  "methods": [
+    "uniform",
+    "plr",
+    "plr-sharp",
+    "weak-region"
+  ],
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "design_seed": 462701,
+  "cases": [
+    {
+      "id": 0,
+      "block": 0,
+      "group": "id",
+      "slope_band": "id",
+      "friction_band": "id",
+      "values": [
+        5.604182,
+        0.401152,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 1,
+      "block": 0,
+      "group": "friction_only",
+      "slope_band": "id",
+      "friction_band": "low",
+      "values": [
+        5.604182,
+        0.089013,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "block": 0,
+      "group": "friction_only",
+      "slope_band": "id",
+      "friction_band": "high",
+      "values": [
+        5.604182,
+        0.496692,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "block": 0,
+      "group": "slope_only",
+      "slope_band": "moderate",
+      "friction_band": "id",
+      "values": [
+        7.349672,
+        0.401152,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "block": 0,
+      "group": "moderate_compound",
+      "slope_band": "moderate",
+      "friction_band": "low",
+      "values": [
+        7.349672,
+        0.089013,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 5,
+      "block": 0,
+      "group": "moderate_compound",
+      "slope_band": "moderate",
+      "friction_band": "high",
+      "values": [
+        7.349672,
+        0.496692,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 6,
+      "block": 0,
+      "group": "slope_only",
+      "slope_band": "far",
+      "friction_band": "id",
+      "values": [
+        8.885651,
+        0.401152,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 7,
+      "block": 0,
+      "group": "far_compound",
+      "slope_band": "far",
+      "friction_band": "low",
+      "values": [
+        8.885651,
+        0.089013,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 8,
+      "block": 0,
+      "group": "far_compound",
+      "slope_band": "far",
+      "friction_band": "high",
+      "values": [
+        8.885651,
+        0.496692,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 9,
+      "block": 1,
+      "group": "id",
+      "slope_band": "id",
+      "friction_band": "id",
+      "values": [
+        6.262043,
+        0.240223,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 10,
+      "block": 1,
+      "group": "friction_only",
+      "slope_band": "id",
+      "friction_band": "low",
+      "values": [
+        6.262043,
+        0.139822,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "block": 1,
+      "group": "friction_only",
+      "slope_band": "id",
+      "friction_band": "high",
+      "values": [
+        6.262043,
+        0.468922,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 12,
+      "block": 1,
+      "group": "slope_only",
+      "slope_band": "moderate",
+      "friction_band": "id",
+      "values": [
+        8.323526,
+        0.240223,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 13,
+      "block": 1,
+      "group": "moderate_compound",
+      "slope_band": "moderate",
+      "friction_band": "low",
+      "values": [
+        8.323526,
+        0.139822,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 14,
+      "block": 1,
+      "group": "moderate_compound",
+      "slope_band": "moderate",
+      "friction_band": "high",
+      "values": [
+        8.323526,
+        0.468922,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 15,
+      "block": 1,
+      "group": "slope_only",
+      "slope_band": "far",
+      "friction_band": "id",
+      "values": [
+        9.382933,
+        0.240223,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 16,
+      "block": 1,
+      "group": "far_compound",
+      "slope_band": "far",
+      "friction_band": "low",
+      "values": [
+        9.382933,
+        0.139822,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 17,
+      "block": 1,
+      "group": "far_compound",
+      "slope_band": "far",
+      "friction_band": "high",
+      "values": [
+        9.382933,
+        0.468922,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "steps": 300000,
+  "episodes_per_cell": 100,
+  "primary": "moderate_compound",
+  "target_pp": 10,
+  "device": "cpu",
+  "verdict": "Three-seed mean primary OOD success minus strongest baseline mean >=10pp; no selective stopping.",
+  "training_pool_sha256": "c68206177a7e6c5ac6e348028f567b75deb41e28bd1755dcbeab1dd0e364991c"
+}

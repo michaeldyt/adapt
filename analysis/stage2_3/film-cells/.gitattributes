@@ -1,0 +1,2 @@
+# Preserve identical hashable bytes from historical run exports on checkout.
+*.csv -text
