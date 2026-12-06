@@ -2,6 +2,12 @@
 *.unity binary
 *.prefab binary
 *.meta binary
+*.gz binary
 */CommunicatorObjects/* binary
 */communicator_objects/* binary
 *.md text
+
+# Preserve the exact bytes covered by the archived Stage 1 checksums.
+analysis/stage1/four-factor-600k/** -text
+historical/stage1/four-factor-600k/** -text
+analysis/stage1/replay_four_factor.py text eol=lf

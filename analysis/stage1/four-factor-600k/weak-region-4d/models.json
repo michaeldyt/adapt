@@ -1,0 +1,17 @@
+{
+  "weak-region-4d/701": {
+    "source": "train-WalkerFrictionStandard-701-20261122-093732-810261",
+    "step": 600048,
+    "sha256": "8a3160616bd35981520f37b8dc58791ec439e8aa75dbf27dc8567c42b02c5852"
+  },
+  "weak-region-4d/702": {
+    "source": "train-WalkerFrictionStandard-702-20261122-100739-344841",
+    "step": 600069,
+    "sha256": "d0eab808756f4923c0a54ae7a32f6596ca05daa35933d7b70eed84d74ec65edc"
+  },
+  "weak-region-4d/703": {
+    "source": "train-WalkerFrictionStandard-703-20261122-103650-857795",
+    "step": 600040,
+    "sha256": "8ed3c0942ff4cbf3487f6fc2ccf84c69adba0ac7201bfa3b61a07b4cc67fadb6"
+  }
+}

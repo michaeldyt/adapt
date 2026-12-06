@@ -1,0 +1,190 @@
+{
+  "design_seed": 462922,
+  "cases": [
+    {
+      "id": 0,
+      "group": "id",
+      "terrain": 0,
+      "values": [
+        6.323906,
+        0.390423,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 1,
+      "group": "id",
+      "terrain": 1,
+      "values": [
+        5.039201,
+        0.284249,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "group": "terrain",
+      "terrain": 2,
+      "values": [
+        8.345803,
+        0.137882,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "group": "terrain",
+      "terrain": 5,
+      "values": [
+        7.251055,
+        0.466332,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "group": "joint",
+      "terrain": 2,
+      "values": [
+        8.345803,
+        0.137882,
+        1,
+        1,
+        1,
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": 5,
+      "group": "joint",
+      "terrain": 2,
+      "values": [
+        8.345803,
+        0.137882,
+        1,
+        1,
+        1,
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": 6,
+      "group": "joint",
+      "terrain": 3,
+      "values": [
+        7.911051,
+        0.079002,
+        1,
+        1,
+        1,
+        0.7,
+        1.3
+      ]
+    },
+    {
+      "id": 7,
+      "group": "joint",
+      "terrain": 3,
+      "values": [
+        7.911051,
+        0.079002,
+        1,
+        1,
+        1,
+        1.3,
+        0.7
+      ]
+    },
+    {
+      "id": 8,
+      "group": "joint",
+      "terrain": 4,
+      "values": [
+        7.806237,
+        0.52211,
+        1,
+        1,
+        1,
+        0.7,
+        1.3
+      ]
+    },
+    {
+      "id": 9,
+      "group": "joint",
+      "terrain": 4,
+      "values": [
+        7.806237,
+        0.52211,
+        1,
+        1,
+        1,
+        1.3,
+        0.7
+      ]
+    },
+    {
+      "id": 10,
+      "group": "joint",
+      "terrain": 5,
+      "values": [
+        7.251055,
+        0.466332,
+        1,
+        1,
+        1,
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": 11,
+      "group": "joint",
+      "terrain": 5,
+      "values": [
+        7.251055,
+        0.466332,
+        1,
+        1,
+        1,
+        1.3,
+        1.3
+      ]
+    }
+  ],
+  "methods": [
+    "uniform",
+    "plr",
+    "plr-sharp",
+    "weak-region"
+  ],
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "steps": 600000,
+  "episodes": 100,
+  "primary": "joint",
+  "switch_rule": "Weak mean exceeds strongest baseline mean and wins >=2 paired seeds against that baseline.",
+  "target_pp": 10,
+  "pool_sha256": "68b9e7fc4d1d20bed94149a370df3c17ea1165c7d74d1c8ea8bf229ae774b48c"
+}

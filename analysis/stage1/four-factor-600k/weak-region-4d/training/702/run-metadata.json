@@ -1,0 +1,52 @@
+{
+  "mode": "train",
+  "terrain": "WalkerFrictionStandard",
+  "method": "residual",
+  "steps": 600000,
+  "episodes": 100,
+  "seed": 702,
+  "alpha": 0.2,
+  "from_run": null,
+  "from_step": null,
+  "keep_checkpoints": 4,
+  "resume_from": null,
+  "checkpoint_interval": 300000,
+  "flat_probability": 0,
+  "force_scale": 1.0,
+  "damper_scale": 1.0,
+  "dynamics_context": true,
+  "left_leg_only": false,
+  "damper_range": null,
+  "mass_scale": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "mass_range": null,
+  "slope": null,
+  "slope_range": [
+    5,
+    7
+  ],
+  "friction_range": [
+    0.15,
+    0.45
+  ],
+  "friction": null,
+  "sampler": "weak-region-4d",
+  "joint_pool": true,
+  "terrain_pool": true,
+  "device": "cpu",
+  "terrain_band": true,
+  "left_leg_band": false,
+  "bilateral_band": true,
+  "run_id": "train-WalkerFrictionStandard-702-20261122-100739-344841",
+  "source_commit": "49898cd3e0fd8a15ddd9b71cc36aa7f773869af1",
+  "protocol": "walker-training-recipe-v2.1",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+  "foundation_sha256": "36aa504303d9000607d0ed3d6d3fd93af10a10731d2165da25bec85698028128",
+  "unity_editor_path": "omitted from public metadata",
+  "foundation_path": "omitted from public metadata"
+}

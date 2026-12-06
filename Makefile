@@ -10,6 +10,7 @@ verify-inputs:
 tables: OUT ?= results/tables
 tables: verify-inputs
 	"$(PYTHON)" analysis/stage1/replay.py
+	"$(PYTHON)" analysis/stage1/replay_four_factor.py
 	"$(PYTHON)" analysis/stage2_3/regenerate.py --tables-only --output "$(OUT)"
 
 figure: OUT ?= results/figure

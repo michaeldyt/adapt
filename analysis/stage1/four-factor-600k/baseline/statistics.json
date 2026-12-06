@@ -1,0 +1,111 @@
+{
+  "per_seed": {
+    "uniform/701": {
+      "id": 100,
+      "terrain": 88.5,
+      "joint": 70.75,
+      "drop": 29.25
+    },
+    "plr/701": {
+      "id": 100,
+      "terrain": 88.5,
+      "joint": 60.25,
+      "drop": 39.75
+    },
+    "plr-sharp/701": {
+      "id": 100,
+      "terrain": 75.5,
+      "joint": 57.75,
+      "drop": 42.25
+    },
+    "weak-region/701": {
+      "id": 99.5,
+      "terrain": 90.5,
+      "joint": 68.25,
+      "drop": 31.25
+    },
+    "uniform/702": {
+      "id": 98.5,
+      "terrain": 77,
+      "joint": 64.5,
+      "drop": 34.0
+    },
+    "plr/702": {
+      "id": 100,
+      "terrain": 85.5,
+      "joint": 69.25,
+      "drop": 30.75
+    },
+    "plr-sharp/702": {
+      "id": 100,
+      "terrain": 79,
+      "joint": 63,
+      "drop": 37
+    },
+    "weak-region/702": {
+      "id": 99.5,
+      "terrain": 86,
+      "joint": 60,
+      "drop": 39.5
+    },
+    "uniform/703": {
+      "id": 100,
+      "terrain": 89,
+      "joint": 73.5,
+      "drop": 26.5
+    },
+    "plr/703": {
+      "id": 100,
+      "terrain": 87,
+      "joint": 70.125,
+      "drop": 29.875
+    },
+    "plr-sharp/703": {
+      "id": 98,
+      "terrain": 86.5,
+      "joint": 69.75,
+      "drop": 28.25
+    },
+    "weak-region/703": {
+      "id": 100,
+      "terrain": 77.5,
+      "joint": 64.625,
+      "drop": 35.375
+    }
+  },
+  "means": {
+    "uniform": {
+      "id": 99.5,
+      "terrain": 84.83333333333333,
+      "joint": 69.58333333333333,
+      "drop": 29.916666666666668
+    },
+    "plr": {
+      "id": 100,
+      "terrain": 87.0,
+      "joint": 66.54166666666667,
+      "drop": 33.458333333333336
+    },
+    "plr-sharp": {
+      "id": 99.33333333333333,
+      "terrain": 80.33333333333333,
+      "joint": 63.5,
+      "drop": 35.833333333333336
+    },
+    "weak-region": {
+      "id": 99.66666666666667,
+      "terrain": 84.66666666666667,
+      "joint": 64.29166666666667,
+      "drop": 35.375
+    }
+  },
+  "best_baseline": "uniform",
+  "paired_diff": [
+    -2.5,
+    -4.5,
+    -8.875
+  ],
+  "gain_pp": -5.291666666666667,
+  "switch": false,
+  "target_met": false
+}

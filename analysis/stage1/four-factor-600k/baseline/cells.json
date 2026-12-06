@@ -1,0 +1,2594 @@
+{
+  "uniform/701/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-701-20261122-043306-660420",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "uniform/701/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-701-20261122-043345-074616",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "uniform/701/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-043421-969610",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 88,
+    "fall": 12,
+    "timeout": 0
+  },
+  "uniform/701/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-043500-270446",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 89,
+    "fall": 11,
+    "timeout": 0
+  },
+  "uniform/701/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-043537-059923",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 54,
+    "fall": 46,
+    "timeout": 0
+  },
+  "uniform/701/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-043613-449592",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 92,
+    "fall": 8,
+    "timeout": 0
+  },
+  "uniform/701/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-701-20261122-043652-344077",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 91,
+    "fall": 9,
+    "timeout": 0
+  },
+  "uniform/701/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-701-20261122-043732-760609",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 81,
+    "fall": 19,
+    "timeout": 0
+  },
+  "uniform/701/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-701-20261122-043809-706452",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 0,
+    "fall": 100,
+    "timeout": 0
+  },
+  "uniform/701/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-701-20261122-043846-116693",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 89,
+    "fall": 11,
+    "timeout": 0
+  },
+  "uniform/701/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-043925-050103",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 65,
+    "fall": 35,
+    "timeout": 0
+  },
+  "uniform/701/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-044003-531164",
+    "source": "train-WalkerFrictionStandard-701-20261121-232217-095059",
+    "step": 600012,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 94,
+    "fall": 6,
+    "timeout": 0
+  },
+  "plr/701/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-701-20261122-044042-409249",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr/701/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-701-20261122-044120-831990",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr/701/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-044157-716164",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 88,
+    "fall": 12,
+    "timeout": 0
+  },
+  "plr/701/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-044238-140559",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 89,
+    "fall": 11,
+    "timeout": 0
+  },
+  "plr/701/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-044317-069930",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 49,
+    "fall": 51,
+    "timeout": 0
+  },
+  "plr/701/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-044355-519952",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 89,
+    "fall": 11,
+    "timeout": 0
+  },
+  "plr/701/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-701-20261122-044436-531719",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 47,
+    "fall": 53,
+    "timeout": 0
+  },
+  "plr/701/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-701-20261122-044515-069917",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 55,
+    "fall": 45,
+    "timeout": 0
+  },
+  "plr/701/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-701-20261122-044551-946096",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 0,
+    "fall": 100,
+    "timeout": 0
+  },
+  "plr/701/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-701-20261122-044626-365814",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 83,
+    "fall": 17,
+    "timeout": 0
+  },
+  "plr/701/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-044705-184288",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 59,
+    "fall": 41,
+    "timeout": 0
+  },
+  "plr/701/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-044741-656962",
+    "source": "train-WalkerFrictionStandard-701-20261122-022514-221054",
+    "step": 600076,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr-sharp/701/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-701-20261122-044820-649102",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr-sharp/701/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-701-20261122-044859-094714",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr-sharp/701/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-044936-013515",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 72,
+    "fall": 28,
+    "timeout": 0
+  },
+  "plr-sharp/701/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-045014-419296",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 79,
+    "fall": 21,
+    "timeout": 0
+  },
+  "plr-sharp/701/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-045053-334809",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 49,
+    "fall": 51,
+    "timeout": 0
+  },
+  "plr-sharp/701/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-045131-772685",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 76,
+    "fall": 24,
+    "timeout": 0
+  },
+  "plr-sharp/701/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-701-20261122-045210-751170",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 10,
+    "fall": 90,
+    "timeout": 0
+  },
+  "plr-sharp/701/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-701-20261122-045249-130891",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 86,
+    "fall": 14,
+    "timeout": 0
+  },
+  "plr-sharp/701/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-701-20261122-045326-071673",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 0,
+    "fall": 100,
+    "timeout": 0
+  },
+  "plr-sharp/701/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-701-20261122-045400-440069",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 89,
+    "fall": 11,
+    "timeout": 0
+  },
+  "plr-sharp/701/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-045437-321052",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 56,
+    "fall": 44,
+    "timeout": 0
+  },
+  "plr-sharp/701/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-045513-708189",
+    "source": "train-WalkerFrictionStandard-701-20261122-024658-561668",
+    "step": 600047,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 96,
+    "fall": 4,
+    "timeout": 0
+  },
+  "weak-region/701/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-701-20261122-045550-567636",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 99,
+    "fall": 1,
+    "timeout": 0
+  },
+  "weak-region/701/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-701-20261122-045629-068501",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "weak-region/701/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-045705-916432",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 84,
+    "fall": 16,
+    "timeout": 0
+  },
+  "weak-region/701/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-045746-272205",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 97,
+    "fall": 3,
+    "timeout": 0
+  },
+  "weak-region/701/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-045825-254765",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 41,
+    "fall": 59,
+    "timeout": 0
+  },
+  "weak-region/701/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-701-20261122-045903-645293",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 89,
+    "fall": 11,
+    "timeout": 0
+  },
+  "weak-region/701/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-701-20261122-045942-519494",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 91,
+    "fall": 9,
+    "timeout": 0
+  },
+  "weak-region/701/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-701-20261122-050022-898322",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 75,
+    "fall": 25,
+    "timeout": 0
+  },
+  "weak-region/701/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-701-20261122-050101-842406",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 6,
+    "fall": 94,
+    "timeout": 0
+  },
+  "weak-region/701/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-701-20261122-050140-345267",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 73,
+    "fall": 27,
+    "timeout": 0
+  },
+  "weak-region/701/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-050217-230949",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 77,
+    "fall": 23,
+    "timeout": 0
+  },
+  "weak-region/701/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-701-20261122-050255-625925",
+    "source": "train-WalkerFrictionStandard-701-20261121-235340-206990",
+    "step": 600057,
+    "seed": 701,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 94,
+    "fall": 6,
+    "timeout": 0
+  },
+  "uniform/702/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-702-20261122-050332-457142",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 97,
+    "fall": 3,
+    "timeout": 0
+  },
+  "uniform/702/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-702-20261122-050410-922331",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "uniform/702/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-050448-001966",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 68,
+    "fall": 32,
+    "timeout": 0
+  },
+  "uniform/702/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-050528-619578",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 86,
+    "fall": 14,
+    "timeout": 0
+  },
+  "uniform/702/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-050607-634902",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 50,
+    "fall": 50,
+    "timeout": 0
+  },
+  "uniform/702/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-050644-035508",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 81,
+    "fall": 19,
+    "timeout": 0
+  },
+  "uniform/702/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-702-20261122-050720-896903",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 81,
+    "fall": 19,
+    "timeout": 0
+  },
+  "uniform/702/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-702-20261122-050801-199862",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 73,
+    "fall": 27,
+    "timeout": 0
+  },
+  "uniform/702/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-702-20261122-050838-150144",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 0,
+    "fall": 100,
+    "timeout": 0
+  },
+  "uniform/702/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-702-20261122-050912-714564",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 91,
+    "fall": 9,
+    "timeout": 0
+  },
+  "uniform/702/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-050949-601014",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 58,
+    "fall": 42,
+    "timeout": 0
+  },
+  "uniform/702/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-051026-071504",
+    "source": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+    "step": 600060,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 82,
+    "fall": 18,
+    "timeout": 0
+  },
+  "plr/702/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-702-20261122-051103-002934",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr/702/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-702-20261122-051141-504377",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr/702/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-051218-517304",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 83,
+    "fall": 17,
+    "timeout": 0
+  },
+  "plr/702/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-051258-959383",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 88,
+    "fall": 12,
+    "timeout": 0
+  },
+  "plr/702/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-051337-965125",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 56,
+    "fall": 44,
+    "timeout": 0
+  },
+  "plr/702/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-051414-477851",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 90,
+    "fall": 10,
+    "timeout": 0
+  },
+  "plr/702/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-702-20261122-051455-507915",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 77,
+    "fall": 23,
+    "timeout": 0
+  },
+  "plr/702/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-702-20261122-051538-064855",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 76,
+    "fall": 24,
+    "timeout": 0
+  },
+  "plr/702/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-702-20261122-051616-992028",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 2,
+    "fall": 98,
+    "timeout": 0
+  },
+  "plr/702/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-702-20261122-051653-510813",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 93,
+    "fall": 7,
+    "timeout": 0
+  },
+  "plr/702/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-051730-572554",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 65,
+    "fall": 35,
+    "timeout": 0
+  },
+  "plr/702/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-051809-135874",
+    "source": "train-WalkerFrictionStandard-702-20261122-030800-385915",
+    "step": 600019,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 95,
+    "fall": 5,
+    "timeout": 0
+  },
+  "plr-sharp/702/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-702-20261122-051846-033166",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr-sharp/702/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-702-20261122-051924-524011",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr-sharp/702/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-052001-440875",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 76,
+    "fall": 24,
+    "timeout": 0
+  },
+  "plr-sharp/702/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-052041-872109",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 82,
+    "fall": 18,
+    "timeout": 0
+  },
+  "plr-sharp/702/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-052118-852205",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 56,
+    "fall": 44,
+    "timeout": 0
+  },
+  "plr-sharp/702/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-052155-346776",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 82,
+    "fall": 18,
+    "timeout": 0
+  },
+  "plr-sharp/702/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-702-20261122-052234-299914",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 33,
+    "fall": 67,
+    "timeout": 0
+  },
+  "plr-sharp/702/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-702-20261122-052312-787176",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 87,
+    "fall": 13,
+    "timeout": 0
+  },
+  "plr-sharp/702/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-702-20261122-052351-775231",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 0,
+    "fall": 100,
+    "timeout": 0
+  },
+  "plr-sharp/702/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-702-20261122-052428-336054",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 82,
+    "fall": 18,
+    "timeout": 0
+  },
+  "plr-sharp/702/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-052507-299430",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 66,
+    "fall": 34,
+    "timeout": 0
+  },
+  "plr-sharp/702/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-052543-743260",
+    "source": "train-WalkerFrictionStandard-702-20261122-033026-896475",
+    "step": 600040,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 98,
+    "fall": 2,
+    "timeout": 0
+  },
+  "weak-region/702/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-702-20261122-052620-676828",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 99,
+    "fall": 1,
+    "timeout": 0
+  },
+  "weak-region/702/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-702-20261122-052659-241242",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "weak-region/702/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-052738-216403",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 74,
+    "fall": 26,
+    "timeout": 0
+  },
+  "weak-region/702/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-052818-734610",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 98,
+    "fall": 2,
+    "timeout": 0
+  },
+  "weak-region/702/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-052855-592779",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 61,
+    "fall": 39,
+    "timeout": 0
+  },
+  "weak-region/702/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-702-20261122-052934-063073",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 48,
+    "fall": 52,
+    "timeout": 0
+  },
+  "weak-region/702/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-702-20261122-053015-069055",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 73,
+    "fall": 27,
+    "timeout": 0
+  },
+  "weak-region/702/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-702-20261122-053055-596587",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 74,
+    "fall": 26,
+    "timeout": 0
+  },
+  "weak-region/702/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-702-20261122-053132-528513",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 0,
+    "fall": 100,
+    "timeout": 0
+  },
+  "weak-region/702/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-702-20261122-053209-055988",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 86,
+    "fall": 14,
+    "timeout": 0
+  },
+  "weak-region/702/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-053248-044082",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 66,
+    "fall": 34,
+    "timeout": 0
+  },
+  "weak-region/702/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-702-20261122-053324-632528",
+    "source": "train-WalkerFrictionStandard-702-20261122-005442-255182",
+    "step": 600054,
+    "seed": 702,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 72,
+    "fall": 28,
+    "timeout": 0
+  },
+  "uniform/703/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-703-20261122-053401-653686",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "uniform/703/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-703-20261122-053440-182974",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "uniform/703/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-053517-119832",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 80,
+    "fall": 20,
+    "timeout": 0
+  },
+  "uniform/703/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-053555-651074",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 98,
+    "fall": 2,
+    "timeout": 0
+  },
+  "uniform/703/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-053632-658446",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 59,
+    "fall": 41,
+    "timeout": 0
+  },
+  "uniform/703/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-053709-105263",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 87,
+    "fall": 13,
+    "timeout": 0
+  },
+  "uniform/703/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-703-20261122-053750-045542",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 92,
+    "fall": 8,
+    "timeout": 0
+  },
+  "uniform/703/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-703-20261122-053832-613480",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 88,
+    "fall": 12,
+    "timeout": 0
+  },
+  "uniform/703/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-703-20261122-053911-579035",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 2,
+    "fall": 98,
+    "timeout": 0
+  },
+  "uniform/703/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-703-20261122-053948-080963",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 92,
+    "fall": 8,
+    "timeout": 0
+  },
+  "uniform/703/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-054027-129080",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 75,
+    "fall": 25,
+    "timeout": 0
+  },
+  "uniform/703/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-054105-602218",
+    "source": "train-WalkerFrictionStandard-703-20261122-012521-189482",
+    "step": 600026,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 93,
+    "fall": 7,
+    "timeout": 0
+  },
+  "plr/703/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-703-20261122-054144-545583",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr/703/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-703-20261122-054225-245106",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr/703/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-054302-294365",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 88,
+    "fall": 12,
+    "timeout": 0
+  },
+  "plr/703/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-054342-781004",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 86,
+    "fall": 14,
+    "timeout": 0
+  },
+  "plr/703/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-054419-806967",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 67,
+    "fall": 33,
+    "timeout": 0
+  },
+  "plr/703/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-054458-414067",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 90,
+    "fall": 10,
+    "timeout": 0
+  },
+  "plr/703/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-703-20261122-054537-351736",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 80,
+    "fall": 20,
+    "timeout": 0
+  },
+  "plr/703/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-703-20261122-054617-696662",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 77,
+    "fall": 23,
+    "timeout": 0
+  },
+  "plr/703/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-703-20261122-054654-700811",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 0,
+    "fall": 100,
+    "timeout": 0
+  },
+  "plr/703/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-703-20261122-054729-020211",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 77,
+    "fall": 23,
+    "timeout": 0
+  },
+  "plr/703/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-054807-890522",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 72,
+    "fall": 28,
+    "timeout": 0
+  },
+  "plr/703/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-054846-474116",
+    "source": "train-WalkerFrictionStandard-703-20261122-035120-788039",
+    "step": 600039,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 98,
+    "fall": 2,
+    "timeout": 0
+  },
+  "plr-sharp/703/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-703-20261122-054923-390246",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 96,
+    "fall": 4,
+    "timeout": 0
+  },
+  "plr-sharp/703/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-703-20261122-055001-941951",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "plr-sharp/703/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-055038-832881",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 88,
+    "fall": 12,
+    "timeout": 0
+  },
+  "plr-sharp/703/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-055119-246932",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 85,
+    "fall": 15,
+    "timeout": 0
+  },
+  "plr-sharp/703/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-055158-111156",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 55,
+    "fall": 45,
+    "timeout": 0
+  },
+  "plr-sharp/703/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-055234-597254",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 91,
+    "fall": 9,
+    "timeout": 0
+  },
+  "plr-sharp/703/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-703-20261122-055313-617064",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 85,
+    "fall": 15,
+    "timeout": 0
+  },
+  "plr-sharp/703/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-703-20261122-055354-269088",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 60,
+    "fall": 40,
+    "timeout": 0
+  },
+  "plr-sharp/703/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-703-20261122-055431-160099",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 0,
+    "fall": 100,
+    "timeout": 0
+  },
+  "plr-sharp/703/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-703-20261122-055505-571143",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 79,
+    "fall": 21,
+    "timeout": 0
+  },
+  "plr-sharp/703/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-055544-549422",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 89,
+    "fall": 11,
+    "timeout": 0
+  },
+  "plr-sharp/703/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-055625-110073",
+    "source": "train-WalkerFrictionStandard-703-20261122-041214-972276",
+    "step": 600045,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 99,
+    "fall": 1,
+    "timeout": 0
+  },
+  "weak-region/703/0": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.390423-703-20261122-055704-063527",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      6.323906,
+      0.390423,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "weak-region/703/1": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.284249-703-20261122-055744-653737",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      5.039201,
+      0.284249,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 100,
+    "fall": 0,
+    "timeout": 0
+  },
+  "weak-region/703/2": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-055823-640749",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 69,
+    "fall": 31,
+    "timeout": 0
+  },
+  "weak-region/703/3": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-055902-278565",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "success": 86,
+    "fall": 14,
+    "timeout": 0
+  },
+  "weak-region/703/4": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-055939-377271",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 61,
+    "fall": 39,
+    "timeout": 0
+  },
+  "weak-region/703/5": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.137882-703-20261122-060017-924318",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      8.345803,
+      0.137882,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 74,
+    "fall": 26,
+    "timeout": 0
+  },
+  "weak-region/703/6": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-703-20261122-060056-953609",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 43,
+    "fall": 57,
+    "timeout": 0
+  },
+  "weak-region/703/7": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.079002-703-20261122-060137-427578",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      7.911051,
+      0.079002,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 81,
+    "fall": 19,
+    "timeout": 0
+  },
+  "weak-region/703/8": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-703-20261122-060216-370095",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      0.7,
+      1.3
+    ],
+    "success": 0,
+    "fall": 100,
+    "timeout": 0
+  },
+  "weak-region/703/9": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.52211-703-20261122-060250-940707",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      7.806237,
+      0.52211,
+      1,
+      1,
+      1,
+      1.3,
+      0.7
+    ],
+    "success": 85,
+    "fall": 15,
+    "timeout": 0
+  },
+  "weak-region/703/10": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-060327-873414",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      0.7,
+      0.7
+    ],
+    "success": 75,
+    "fall": 25,
+    "timeout": 0
+  },
+  "weak-region/703/11": {
+    "run": "evaluate-WalkerFrictionStandard-mu0.466332-703-20261122-060406-377139",
+    "source": "train-WalkerFrictionStandard-703-20261122-015541-161552",
+    "step": 600046,
+    "seed": 703,
+    "values": [
+      7.251055,
+      0.466332,
+      1,
+      1,
+      1,
+      1.3,
+      1.3
+    ],
+    "success": 98,
+    "fall": 2,
+    "timeout": 0
+  }
+}
