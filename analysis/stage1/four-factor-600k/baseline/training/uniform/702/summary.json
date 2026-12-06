@@ -1,0 +1,39 @@
+{
+  "run_id": "train-WalkerFrictionStandard-702-20261122-002454-936106",
+  "episodes": 8547,
+  "success": 7303,
+  "fall": 1244,
+  "timeout": 0,
+  "success_rate": 0.8544518544518545,
+  "mean_progress": 4.374132502632481,
+  "mean_success_seconds": 5.220443434205105,
+  "terrain_episode_counts": {
+    "distinct_conditions": 64
+  },
+  "applied_dynamics_ranges": {
+    "damper_scale": [
+      1.0,
+      1.0
+    ],
+    "left_arm_mass_scale": [
+      1.0,
+      1.0
+    ],
+    "right_arm_mass_scale": [
+      1.0,
+      1.0
+    ],
+    "left_leg_mass_scale": [
+      0.800475121,
+      1.19783854
+    ],
+    "right_leg_mass_scale": [
+      0.802841604,
+      1.19753087
+    ],
+    "total_mass_kg": [
+      100.09079,
+      117.690399
+    ]
+  }
+}

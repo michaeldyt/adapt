@@ -22,7 +22,7 @@ Clone the `main` branch and open the repository root. With Python 3.10 or 3.11, 
 make tables
 ```
 
-This needs no Unity, GPU, weights, network access or third-party Python packages. It prints the Stage 1 sampler comparison and writes ten CSVs to `results/tables/`. The CSVs summarize archived episodes; this command does not collect new ones. To plot how route completion changes during adaptation:
+This needs no Unity, GPU, weights, network access or third-party Python packages. It prints the two-factor Stage 1 sampler comparison, validates the separate four-factor follow-up against its recorded Unity episodes, and writes ten Stage 2/3 CSVs to `results/tables/`. The command replays archived results and does not collect new episodes. To plot how route completion changes during adaptation:
 
 ```bash
 python3 -m venv .venv-plot
@@ -108,7 +108,7 @@ $Py = "$Adapt/.venv-stage1/Scripts/python.exe"
 & $Py "$Adapt/analysis/stage1/run_two_factor.py" $Run $Editor --execute
 ```
 
-**Limit:** the original 12 trained policies and per-episode `delivery.zip` are not available. New training cannot recover those exact files. The separate four-factor follow-up also lacks its locked conditions and raw counts. See [Stage 1 provenance and recovery options](docs/stage1.md).
+**Limit:** the original two-factor 300k trained policies and per-episode `delivery.zip` are not available. New training cannot recover those exact files. The separate four-factor 600k follow-up does include locked conditions and Unity episode records, although its checkpoint weights and Unity binaries are not distributed. Weak-region-4D reused the four-factor panel after those cases were known. See [Stage 1 protocols and provenance](docs/stage1.md).
 
 ## Stage 2 — Motion features and first-visit transfer
 

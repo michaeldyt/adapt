@@ -1,0 +1,103 @@
+{
+  "per_seed": {
+    "uniform": {
+      "701": {
+        "id": 100,
+        "terrain": 88.5,
+        "joint": 70.75
+      },
+      "702": {
+        "id": 98.5,
+        "terrain": 77,
+        "joint": 64.5
+      },
+      "703": {
+        "id": 100,
+        "terrain": 89,
+        "joint": 73.5
+      }
+    },
+    "plr": {
+      "701": {
+        "id": 100,
+        "terrain": 88.5,
+        "joint": 60.25
+      },
+      "702": {
+        "id": 100,
+        "terrain": 85.5,
+        "joint": 69.25
+      },
+      "703": {
+        "id": 100,
+        "terrain": 87,
+        "joint": 70.125
+      }
+    },
+    "plr-sharp": {
+      "701": {
+        "id": 100,
+        "terrain": 75.5,
+        "joint": 57.75
+      },
+      "702": {
+        "id": 100,
+        "terrain": 79,
+        "joint": 63
+      },
+      "703": {
+        "id": 98,
+        "terrain": 86.5,
+        "joint": 69.75
+      }
+    },
+    "weak-region": {
+      "701": {
+        "id": 99.5,
+        "terrain": 90.5,
+        "joint": 68.25
+      },
+      "702": {
+        "id": 99.5,
+        "terrain": 86,
+        "joint": 60
+      },
+      "703": {
+        "id": 100,
+        "terrain": 77.5,
+        "joint": 64.625
+      }
+    },
+    "weak-region-4d": {
+      "701": {
+        "id": 100,
+        "terrain": 82.5,
+        "joint": 65.5
+      },
+      "702": {
+        "id": 100,
+        "terrain": 88.5,
+        "joint": 70.375
+      },
+      "703": {
+        "id": 100,
+        "terrain": 87.5,
+        "joint": 67.5
+      }
+    }
+  },
+  "best_baseline": "uniform",
+  "paired_vs_baseline": [
+    -5.25,
+    5.875,
+    -6.0
+  ],
+  "paired_vs_old": [
+    -2.75,
+    10.375,
+    2.875
+  ],
+  "switch": false,
+  "target_met": false,
+  "foundation_sha256": "36aa504303d9000607d0ed3d6d3fd93af10a10731d2165da25bec85698028128"
+}

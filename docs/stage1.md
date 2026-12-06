@@ -106,13 +106,8 @@ Preflight checks the prepared sources and checkpoint, runs `experiments/residual
 
 ## Separate 600k four-factor follow-up
 
-This follow-up varies slope, friction and both leg masses on a separate panel. The original 600k training pool, locked primary case IDs, Weak-region-4D implementation, model identities and per-cell counts were not recovered. Neither the older `joint-heldout-v1.json` nor the Stage 2 factorial study supplies these inputs.
+The archived four-factor comparison varies slope, ground friction, and both leg masses. Its 64-condition training pool, 12 evaluation cases, model identities, all 180 per-condition outcome counts, and Unity episode logs are in [`analysis/stage1/four-factor-600k/`](../analysis/stage1/four-factor-600k/). The matched training-source snapshots are in [`historical/stage1/four-factor-600k/`](../historical/stage1/four-factor-600k/).
 
-If the owner supplies the actual counts, export a CSV `four-factor-cells.csv` with columns `method,seed,case_id,success,episodes`, retaining the original model IDs and physics manifest separately. Method IDs: `uniform`, `plr`, `plr-sharp`, `weak-region`, `weak-region-4d`. Put the eight locked primary IDs in `primary-ids.txt`, one per line. In Bash:
+Run `python3 analysis/stage1/replay_four_factor.py` to verify the file hashes, training pool, training records, applied physics, and all 18,000 evaluation episodes, then recompute the summaries. `make tables` runs this check with the two-factor and Stage 2/3 table replays. The primary metric gives equal weight to the eight joint-shift conditions within each training seed, then reports mean and sample SD across the three seeds.
 
-```bash
-mapfile -t primary < primary-ids.txt
-python3 analysis/stage1/four_factor.py four-factor-cells.csv "${primary[@]}"
-```
-
-The command requires 5 methods × 3 seeds × 8 selected cases = 120 cells, weights cases equally within each seed, and reports seed sample SDs and paired gains. It cannot authenticate an arbitrary CSV. Do not backsolve per-seed values or invent a panel from rounded means.
+The original four-sampler models were evaluated on the locked 12-case panel. Weak-region-4D was trained and later evaluated on that same panel after those cases were already known. This is a same-panel follow-up rather than an independent held-out confirmation. It did not outperform Uniform on the primary joint-shift metric. Checkpoint files, the flat-ground foundation weights, and Unity binaries are not included. The model registry records checkpoint digests, and the README describes the external runtime requirements.

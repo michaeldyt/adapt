@@ -1,4 +1,4 @@
-"""Score the original 600k primary panel IF its owner supplies per-cell counts (not included)."""
+"""Score the eight joint-shift conditions in the archived 600k four-factor panel."""
 import argparse
 import csv
 import statistics
@@ -42,7 +42,7 @@ def score(path, primary_ids):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('cells', type=Path, help='normalized original four-factor per-cell outcomes (see docs/stage1.md)')
-    parser.add_argument('case_id', nargs=8, help='the eight primary IDs from the original locked four-factor plan')
+    parser.add_argument('cells', type=Path, help='normalized four-factor per-cell outcomes (see docs/stage1.md)')
+    parser.add_argument('case_id', nargs=8, help='the eight joint-shift IDs from the locked four-factor plan')
     args = parser.parse_args()
     score(args.cells, args.case_id)

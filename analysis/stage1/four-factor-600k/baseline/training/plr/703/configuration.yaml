@@ -1,0 +1,51 @@
+behaviors:
+  Walker:
+    checkpoint_interval: 300000
+    even_checkpoints: false
+    hyperparameters:
+      batch_size: 512
+      beta: 0.005
+      buffer_size: 5120
+      epsilon: 0.2
+      lambd: 0.95
+      learning_rate: 0.0003
+      learning_rate_schedule: linear
+      num_epoch: 3
+    keep_checkpoints: 4
+    max_steps: 600000
+    network_settings:
+      hidden_units: 128
+      normalize: true
+      num_layers: 2
+      vis_encode_type: simple
+    reward_signals:
+      extrinsic:
+        gamma: 0.995
+        strength: 1.0
+    summary_freq: 5000
+    threaded: false
+    time_horizon: 1000
+    trainer_type: walker_residual
+environment_parameters:
+  fixed_route: 1.0
+  friction_control: 1.0
+  ground_friction: 0.6
+  ground_friction_max: 0.45
+  ground_friction_min: 0.15
+  joint_pool: 2.0
+  plr_session: 509783.0
+  route_distance: 6.0
+  route_radius: 0.75
+  route_speed: 2.0
+  route_timeout: 10.0
+  slope_control: 1.0
+  slope_degrees_max: 7
+  slope_degrees_min: 5
+  terrain_pool_v1: 4.0
+  walker_damper_scale: 1.0
+  walker_dynamics_seed: 703
+  walker_force_scale: 1.0
+  walker_left_arm_mass: 1.0
+  walker_left_leg_mass: 1.0
+  walker_right_arm_mass: 1.0
+  walker_right_leg_mass: 1.0
